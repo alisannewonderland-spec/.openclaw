@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "deviceId": "c81f32cfa3fa754e9bbbe7d2a33d68c34d71c6a5aec9c25b8a3cbae1ed0d9b04",
+  "tokens": {
+    "operator": {
+      "token": "BLCVm6t9wuZgwr0WC9keVAM588hVTMMvDnyuD7YJQJU",
+      "role": "operator",
+      "scopes": [
+        "operator.admin",
+        "operator.read",
+        "operator.write"
+      ],
+      "updatedAtMs": 1778271687072
+    }
+  }
+}

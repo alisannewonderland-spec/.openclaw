@@ -1,0 +1,8 @@
+.env
+backups/
+.venv/
+*.log
+*.swp
+credentials/
+security/
+tasks/

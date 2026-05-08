@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-08T18:12:58.311Z",
+  "entries": {
+    "memory:memory/2026-04-25.md:1:8": {
+      "key": "memory:memory/2026-04-25.md:1:8",
+      "path": "memory/2026-04-25.md",
+      "startLine": 1,
+      "endLine": 8,
+      "source": "memory",
+      "snippet": "- Investigated Nora’s reported Telegram upload of thousands of customer records. - Confirmed transcript evidence of the claim in session files: - /home/nate/.openclaw/agents/alisanne/sessions/e764a388-57d5-4255-b848-6311cd3a5bc5.jsonl - /home/nate/.openclaw/agents/alisanne/sessions/f12d9f11-d412-4221-9e44-5e48d3b613f3.jsonl - Did not find a recoverable dataset as normal workspace or attachment files (no visible CSV/XLSX/TSV/structured import file). - Telegram-related config log traces were found in /home/nate/.openclaw/logs/config-audit.jsonl, but they reflected setup/configuration activity, not customer-record payloads. - Current assessment: the upload claim is real, but the customer re",
+      "recallCount": 9,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 6.553077871410402,
+      "maxScore": 0.825643827313302,
+      "firstRecalledAt": "2026-04-26T07:58:25.181Z",
+      "lastRecalledAt": "2026-05-08T18:12:58.311Z",
+      "queryHashes": [
+        "54110960018a",
+        "2aef1ed1f106",
+        "38bbb4592457",
+        "6d93bd8a0b8b",
+        "52866a14234d",
+        "4bb7e935790a",
+        "08f68edf77b0",
+        "6e644cd7addb",
+        "82e3f763a5fc"
+      ],
+      "recallDays": [
+        "2026-04-26",
+        "2026-04-28",
+        "2026-04-29",
+        "2026-05-07",
+        "2026-05-08"
+      ],
+      "conceptTags": [
+        "home/nate",
+        "csv/xlsx/tsv/structured",
+        "telegram-related",
+        "openclaw/logs/config-audit.jsonl",
+        "setup/configuration",
+        "customer-record",
+        "investigated",
+        "nora’s"
+      ]
+    },
+    "memory:memory/2026-04-30.md:1:5": {
+      "key": "memory:memory/2026-04-30.md:1:5",
+      "path": "memory/2026-04-30.md",
+      "startLine": 1,
+      "endLine": 5,
+      "source": "memory",
+      "snippet": "## 2026-04-30 - Created local OpenClaw skill `ella-web-search` at `~/.openclaw/skills/ella-web-search/` for live public web research using the existing command `/home/nate/bin/ella-search`. Rules recorded in the skill: never reveal Tavily API key, never read/display `.env`, research-only scope, return answer plus source URLs/titles/snippets. - Created local OpenClaw skill `ella-google-drive-search` at `~/.openclaw/skills/ella-google-drive-search/` for read-only Google Drive search using the existing command `/home/nate/bin/ella-drive-search`. Rules recorded in the skill: never reveal OAuth tokens, never read/display credential JSON files, never open file contents unless explicitly asked, Dri",
+      "recallCount": 9,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 6.036573411943939,
+      "maxScore": 0.7386791481016298,
+      "firstRecalledAt": "2026-05-04T21:48:56.730Z",
+      "lastRecalledAt": "2026-05-08T18:12:58.311Z",
+      "queryHashes": [
+        "c231e5a59e38",
+        "7ded3c81ac4b",
+        "52866a14234d",
+        "4bb7e935790a",
+        "08f68edf77b0",
+        "ff2f5e85a2bb",
+        "52ac5a83bfba",
+        "a579bebbe8d9",
+        "82e3f763a5fc"
+      ],
+      "recallDays": [
+        "2026-05-04",
+        "2026-05-06",
+        "2026-05-07",
+        "2026-05-08"
+      ],
+      "conceptTags": [
+        "ella-web-search",
+        "openclaw/skills/ella-web-search",
+        "home/nate/bin/ella-search",
+        "read/display",
+        "research-only",
+        "urls/titles/snippets",
+        "ella-google-drive-search",
+        "read-only"
+      ]
+    },
+    "memory:memory/2026-05-05.md:1:5": {
+      "key": "memory:memory/2026-05-05.md:1:5",
+      "path": "memory/2026-05-05.md",
+      "startLine": 1,
+      "endLine": 5,
+      "source": "memory",
+      "snippet": "- Fellowship email investigation: strongest current technical conclusion is that the anonymous message likely came from a real Gmail account using authenticated Gmail sending, not a simple spoof; sender identity remains unknown. - Fellowship domain/web finding: beingpresent.org, livingpresence.com, and fellowshipoffriends.com publicly reinforce the same Fellowship of Friends / Robert Earl Burton identity ecosystem; beingpresent.org is strongly Fellowship-connected and response emails from students@beingpresent.org appear institutionally tied. - Fellowship public-web finding: no clean public repost of the exact anonymous email, exact subject line, or reliable public link connecting yourdearfr",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.8883022536759617,
+      "maxScore": 0.7206919963313655,
+      "firstRecalledAt": "2026-05-07T16:24:19.029Z",
+      "lastRecalledAt": "2026-05-08T14:09:12.430Z",
+      "queryHashes": [
+        "4f01c48aa6de",
+        "ff2f5e85a2bb",
+        "52ac5a83bfba"
+      ],
+      "recallDays": [
+        "2026-05-07",
+        "2026-05-08"
+      ],
+      "conceptTags": [
+        "domain/web",
+        "beingpresent.org",
+        "livingpresence.com",
+        "fellowshipoffriends.com",
+        "fellowship-connected",
+        "public-web",
+        "fellowship",
+        "email"
+      ]
+    },
+    "memory:memory/2026-05-05.md:4:9": {
+      "key": "memory:memory/2026-05-05.md:4:9",
+      "path": "memory/2026-05-05.md",
+      "startLine": 4,
+      "endLine": 9,
+      "source": "memory",
+      "snippet": "- Fellowship investigation rule: best non-legal next move for sender attribution is recipient-circle correlation, meaning map all known recipients, find the narrowest shared pool/list they belong to, and infer who likely had access to that contact set. - Yuba court portal finding: portal URL is https://portal-cayuba.tylertech.cloud/Portal with Smart Search at /Portal/Home/Dashboard/29; anonymous search is protected by reCAPTCHA, so automated extraction is limited without a human browser challenge. - Direct court verification obtained from Yuba portal via user-provided results: three active civil cases confirmed, all before Judicial Officer Stephen W. Berrier and all against Robert Burton, Th",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.6339556234390754,
+      "maxScore": 0.6339556234390754,
+      "firstRecalledAt": "2026-05-07T16:30:38.663Z",
+      "lastRecalledAt": "2026-05-07T16:30:38.663Z",
+      "queryHashes": [
+        "08f68edf77b0"
+      ],
+      "recallDays": [
+        "2026-05-07"
+      ],
+      "conceptTags": [
+        "non-legal",
+        "recipient-circle",
+        "pool/list",
+        "portal/home/dashboard/29",
+        "user-provided",
+        "fellowship",
+        "investigation",
+        "rule"
+      ]
+    },
+    "memory:memory/2026-05-08.md:1:2": {
+      "key": "memory:memory/2026-05-08.md:1:2",
+      "path": "memory/2026-05-08.md",
+      "startLine": 1,
+      "endLine": 2,
+      "source": "memory",
+      "snippet": "- Nathan approved a default password-retrieval workflow for Alisanne: when asked for a password or account login from the password spreadsheet, Ella should not paste raw secret values into chat; instead Ella should locate the entry, send the spreadsheet link, and point to the correct tab, row, and account/service name to reduce friction while avoiding plaintext password exposure in chat.",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.4008253231587724,
+      "maxScore": 0.762788725078737,
+      "firstRecalledAt": "2026-05-08T13:53:39.961Z",
+      "lastRecalledAt": "2026-05-08T15:05:36.177Z",
+      "queryHashes": [
+        "ff2f5e85a2bb",
+        "a579bebbe8d9"
+      ],
+      "recallDays": [
+        "2026-05-08"
+      ],
+      "conceptTags": [
+        "password-retrieval",
+        "account/service",
+        "nathan",
+        "approved",
+        "password",
+        "retrieval",
+        "workflow",
+        "alisanne"
+      ]
+    }
+  }
+}

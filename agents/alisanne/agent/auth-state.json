@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "lastGood": {
+    "openai-codex": "openai-codex:nathanbatiste1976@gmail.com"
+  },
+  "usageStats": {
+    "openai-codex:nathanbatiste1976@gmail.com": {
+      "errorCount": 0,
+      "lastUsed": 1778271712172
+    }
+  }
+}

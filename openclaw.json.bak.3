@@ -1,0 +1,126 @@
+{
+  "identity": {
+    "name": "Cinderella",
+    "theme": "review-first business assistant",
+    "emoji": "🗝️"
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "/home/nate/.openclaw/workspace",
+      "models": {
+        "openai-codex/gpt-5.4": {}
+      },
+      "model": {
+        "primary": "openai-codex/gpt-5.4"
+      }
+    },
+    "list": [
+      {
+        "id": "alisanne",
+        "name": "Alisanne",
+        "workspace": "/home/nate/.openclaw/agents/alisanne/workspace",
+        "model": {
+          "primary": "openai-codex/gpt-5.4"
+        },
+        "identity": {
+          "name": "Cinderella",
+          "emoji": "🗝️"
+        }
+      }
+    ]
+  },
+  "gateway": {
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "a6bac818c11f6404bad8066b072525fee8cae70f4f1da2c7"
+    },
+    "port": 18789,
+    "bind": "loopback",
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "controlUi": {
+      "allowInsecureAuth": true
+    },
+    "nodes": {
+      "denyCommands": [
+        "camera.snap",
+        "camera.clip",
+        "screen.record",
+        "contacts.add",
+        "calendar.add",
+        "reminders.add",
+        "sms.send",
+        "sms.search"
+      ]
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "coding"
+  },
+  "auth": {
+    "profiles": {
+      "openai-codex:nathanbatiste1976@gmail.com": {
+        "provider": "openai-codex",
+        "mode": "oauth",
+        "email": "nathanbatiste1976@gmail.com"
+      }
+    }
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "boot-md": {
+          "enabled": true
+        },
+        "bootstrap-extra-files": {
+          "enabled": true
+        },
+        "command-logger": {
+          "enabled": true
+        },
+        "session-memory": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-04-10T18:50:00.832Z",
+    "lastRunVersion": "2026.4.9",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.4.9",
+    "lastTouchedAt": "2026-04-10T18:50:18.084Z"
+  },
+  "plugins": {
+    "entries": {
+      "openai": {
+        "enabled": true
+      }
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "alisanne",
+      "match": {
+        "channel": "telegram"
+      }
+    }
+  ],
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "botToken": "PASTE_YOUR_TELEGRAM_BOT_TOKEN_HERE",
+      "dmPolicy": "pairing"
+    }
+  }
+}

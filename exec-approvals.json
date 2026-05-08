@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "socket": {
+    "path": "/home/nate/.openclaw/exec-approvals.sock",
+    "token": "TZEMzcuV3JmeKmHYoJ7m3HjiH9yvfXhP"
+  },
+  "defaults": {},
+  "agents": {}
+}
